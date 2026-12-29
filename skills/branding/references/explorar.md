@@ -33,6 +33,7 @@ Fica só a ideia que passa em tudo:
 - **Dá para entender de primeira?** Se precisa de explicação, não serve.
 - **É verdade?** A imagem não pode prometer o que a empresa não entrega nem contar um fato que ninguém confirmou. Se a ideia depende de um hábito que a empresa ainda não tem, diga isso: primeiro ela passa a fazer, depois conta.
 - **Soa como ela?** Compare com "Como fala". Trocadilho só se a marca brinca assim.
+- **Cabe todo mundo?** A cena não pode supor que o cliente tem carro, casa própria, filhos ou certa renda, a menos que o guia diga isso.
 - **Não machuca?** Cuidado com imagens de doença, guerra, família e religião.
 
 Se sobrarem duas, entregue duas. Não complete a lista com ideia fraca.
