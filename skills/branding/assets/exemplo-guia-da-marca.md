@@ -114,7 +114,6 @@ As quatro primeiras linhas foram aprovadas. [intenção] A última ainda não. [
 ## Nomes e marcas
 
 - **Unidades:** "Quatro Quintais" e o bairro. [fato]
-- **Clínica comprada:** "Vila Bigode, uma clínica Quatro Quintais". [intenção] Ainda sem confirmação. Pergunte antes de usar em público.
 - **Serviços:** nome comum, que diga o que é. "Consulta de retorno", não "Quintal Care". [intenção]
 - **Origem do nome:** os quintais das casas onde os fundadores cresceram. Não é o número de clínicas. [fato]
 
@@ -129,4 +128,4 @@ As quatro primeiras linhas foram aprovadas. [intenção] A última ainda não. [
 
 - **Feito com:** uma entrevista, o site, o Instagram, 60 avaliações e o manual de 2019.
 - **Quem decide mudanças:** [não definido]
-- **Rever quando:** o nome da Vila Bigode for decidido, ou uma nova clínica abrir.
+- **Rever quando:** uma nova clínica abrir ou um serviço novo for lançado.

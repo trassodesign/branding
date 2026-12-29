@@ -44,7 +44,7 @@ As perguntas são modelos. Reescreva com as palavras e o mundo daquela empresa.
 | 11 | Conte em que pé está a escolha do nome. |
 | 12 | Quem vai dizer "pode ir" para a primeira peça, como a placa ou o site? |
 
-Nesse caso, faça a 10 e a 11 e deixe de fora a 4, se a pesquisa ou a conversa já mostrarem as alternativas. O que a pessoa viu acontecer é [fato]; o que ela vai fazer é [intenção].
+Nesse caso, a 10 e a 11 ficam. Para caber em 10, faça a 3 antes da 2 e pule a 2 se a pessoa já tiver aparecido. Se ainda passar, deixe de fora a 4 e depois a 8, e registre o que ficou sem resposta. O que a pessoa viu acontecer é [fato]; o que ela vai fazer é [intenção].
 
 - **Nome escolhido:** lembre de consultar INPI, domínio e redes antes da placa. Critérios em `references/decidir.md`.
 - **Reservado:** pergunte, na confirmação final, se o nome e a data de abertura já podem ir para o guia.
@@ -55,6 +55,8 @@ Nesse caso, faça a 10 e a 11 e deixe de fora a 4, se a pesquisa ou a conversa j
 **Pessoa com pressa:** faça a 1, a 3, a 4, a 9 e a 12. Avise que o diagnóstico sai mais raso e liste o que ficou de fora.
 
 ### Como reagir às respostas
+
+**O que conta como pergunta:** toda pergunta nova, inclusive a que esclarece uma contradição. Refazer a mesma, com opções ou pedindo um exemplo, não conta, mas só vale uma vez por pergunta. Se faltar espaço para esclarecer algo, registre a dúvida e não use aquilo como [fato].
 
 - **Resposta genérica** ("qualidade", "amor pelo que fazemos"): acolha e peça a cena. "Quando foi a última vez que isso apareceu na prática?" Uma vez só. Se não vier, siga.
 - **Resposta rica:** aproveite para uma pergunta de continuação no lugar de outra do mapa. O total continua até 10, com no máximo 2 trocas. **Não troque a 5, a 6, a 7, a 9 nem a 12:** sem elas faltam o que é próprio, o "por quê", o ponto de vista, o tom e quem decide.

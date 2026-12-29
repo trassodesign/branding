@@ -20,6 +20,6 @@ Na dúvida, prefira menos marcas. Cada nome novo precisa de alguém que cuide de
 
 Sem resposta para 1 ou 2, não recomende a troca. Diga o que verificar.
 
-**Regra de nome:** registre o padrão que já existe. Se não houver, sugira um simples, como [intenção].
+**Regra de nome:** registre o padrão que já existe. Se não houver, sugira um simples, como [sugestão]. Só vira [intenção] depois que a pessoa aceitar.
 
 **Vai para o guia em:** Nomes e marcas.

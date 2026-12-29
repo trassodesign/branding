@@ -6,6 +6,7 @@
 **Quem respondeu:** uma das duas pessoas fundadoras
 **Também foi lido:** site, Instagram das 4 unidades, 60 avaliações públicas e o manual de marca de 2019
 **Por que agora:** a rede comprou a Vila Bigode, clínica de bairro com 20 anos, e não sabe o que fazer com o nome dela
+**Reservado:** o nome proposto para a Vila Bigode ainda não foi decidido. Fica só aqui, fora do guia
 
 ## Em resumo
 

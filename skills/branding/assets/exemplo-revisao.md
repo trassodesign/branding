@@ -10,14 +10,14 @@
 
 **Versão revisada**
 
-> Bafinho também é assunto de veterinário. 🐶 Antes da limpeza, a gente examina a boca do seu cachorro, explica o que encontrou e entrega o orçamento por escrito. Você decide com calma se é para agora ou se pode esperar.
+> Bafinho também é assunto de veterinário. 🐶 Antes da limpeza, a gente explica cada passo e entrega o orçamento por escrito. Você decide com calma se é para agora ou se pode esperar.
 
 **O que mudou e por quê**
 
 1. **"Sem dor e sem risco"** saiu. É uma promessa médica que o guia não sustenta, e quem tem medo do procedimento merece uma explicação.
-2. **"O melhor da região, com excelência"** virou o que a clínica faz: examinar, explicar e dar o orçamento por escrito. Isso está no guia como fato.
+2. **"O melhor da região, com excelência"** virou o que a clínica faz: explicar antes e dar o orçamento por escrito. Isso está no guia como fato.
 3. **"Corra, vagas limitadas"** virou "decide com calma". A marca evita pressa quando não há urgência.
 4. **"Pet"** virou "seu cachorro", como o guia pede. A leveza ficou no começo do texto.
 
 **Confirme antes de publicar**
-- O exame da boca acontece sempre antes de marcar a limpeza?
+- Toda limpeza pode esperar a decisão da pessoa, ou há casos urgentes? Se houver, troque o fim do texto por "Você entende tudo antes de decidir".

@@ -24,7 +24,7 @@ Serve para empresa que já existe e para quem está começando.
 
 > **Antes:** "Sorriso de milhões! 😍🐶 Aqui o seu pet recebe o melhor tratamento odontológico da região, com excelência e muito amor. Limpeza sem dor e sem risco! Corra e agende, vagas limitadas!"
 >
-> **Depois:** "Bafinho também é assunto de veterinário. 🐶 Antes da limpeza, a gente examina a boca do seu cachorro, explica o que encontrou e entrega o orçamento por escrito. Você decide com calma se é para agora ou se pode esperar."
+> **Depois:** "Bafinho também é assunto de veterinário. 🐶 Antes da limpeza, a gente explica cada passo e entrega o orçamento por escrito. Você decide com calma se é para agora ou se pode esperar."
 
 A clínica é fictícia. Veja os resultados completos dela: [diagnóstico](skills/branding/assets/exemplo-diagnostico.md), [guia da marca](skills/branding/assets/exemplo-guia-da-marca.md), [revisão](skills/branding/assets/exemplo-revisao.md), [decisão](skills/branding/assets/exemplo-decisao.md) e [ideias novas](skills/branding/assets/exemplo-explorar.md).
 
