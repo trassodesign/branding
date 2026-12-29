@@ -1,6 +1,6 @@
 ---
 name: branding
-description: Entrevista uma empresa sobre a própria marca, uma pergunta por vez, e entrega um diagnóstico (o que já existe, o que falta e as prioridades) e um guia da marca que a IA consulta para escrever e decidir. Também revisa textos para que soem como a marca e ajuda a decidir nome, submarca e o destino de uma empresa comprada. Use quando alguém pedir diagnóstico, auditoria ou avaliação de marca, quiser organizar branding, posicionamento, tom de voz ou identidade, criar um guia ou manual de marca para IA, estiver começando uma marca do zero, precisar dar nome a um produto, serviço ou empresa, não souber o que fazer com a marca de uma empresa comprada, ou quiser saber se um post, site, proposta ou e-mail está genérico ou fora do tom da marca.
+description: Entrevista uma empresa sobre a própria marca, uma pergunta por vez, e entrega um diagnóstico (o que já existe, o que falta e as prioridades) e um guia da marca que a IA consulta para escrever e decidir. Também revisa textos para que soem como a marca, ajuda a decidir nome, submarca e o destino de uma empresa comprada, e explora analogias, conceitos e temas novos para contar a mesma marca. Use quando alguém pedir diagnóstico, auditoria ou avaliação de marca, quiser organizar branding, posicionamento, tom de voz ou identidade, criar um guia ou manual de marca para IA, estiver começando uma marca do zero, precisar dar nome a um produto, serviço ou empresa, não souber o que fazer com a marca de uma empresa comprada, sentir que repete sempre a mesma mensagem, procurar uma metáfora, um conceito de campanha ou assunto para falar da marca, ou quiser saber se um post, site, proposta ou e-mail está genérico ou fora do tom da marca.
 ---
 
 # Branding
@@ -41,5 +41,6 @@ Escolha o uso pelo pedido e leia só o arquivo dele:
 - **Diagnosticar** (`references/diagnosticar.md`): conhecer, avaliar ou organizar a marca, ou criar o guia. O roteiro diz quando abrir cada arquivo de `references/ferramentas/`.
 - **Revisar** (`references/revisar.md`): a pessoa trouxe um texto, ou pediu para melhorar um.
 - **Decidir** (`references/decidir.md`): a dúvida é sobre nome, submarca ou empresa comprada.
+- **Explorar** (`references/explorar.md`): a pessoa quer ideias, analogias ou conceitos novos para contar a marca que já tem.
 
-Se o pedido não deixar claro, pergunte qual dos três ajuda agora. Quem pediu só uma revisão ou uma decisão não precisa passar pela entrevista.
+Se o pedido não deixar claro, pergunte qual dos quatro ajuda agora. Quem pediu só uma revisão, uma decisão ou ideias não precisa passar pela entrevista.

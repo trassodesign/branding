@@ -16,6 +16,8 @@ Muita marca diz "qualidade, confiança e soluções completas". O concorrente ta
 
 **Decidir.** Ajuda a escolher um nome, a saber se um produto precisa de marca própria e a resolver o que fazer com a marca de uma empresa comprada.
 
+**Explorar.** Sem saber o que falar da sua marca? Peça ideias novas que continuem parecendo a sua empresa. Cada uma vem com um texto de exemplo e um aviso de até onde ela funciona.
+
 Serve para empresa que já existe e para quem está começando.
 
 ## Um exemplo
@@ -24,7 +26,7 @@ Serve para empresa que já existe e para quem está começando.
 >
 > **Depois:** "Bafinho também é assunto de veterinário. 🐶 Antes da limpeza, a gente examina a boca do seu cachorro, explica o que encontrou e entrega o orçamento por escrito. Você decide com calma se é para agora ou se pode esperar."
 
-A clínica é fictícia. Veja os resultados completos dela: [diagnóstico](skills/branding/assets/exemplo-diagnostico.md), [guia da marca](skills/branding/assets/exemplo-guia-da-marca.md), [revisão](skills/branding/assets/exemplo-revisao.md) e [decisão](skills/branding/assets/exemplo-decisao.md).
+A clínica é fictícia. Veja os resultados completos dela: [diagnóstico](skills/branding/assets/exemplo-diagnostico.md), [guia da marca](skills/branding/assets/exemplo-guia-da-marca.md), [revisão](skills/branding/assets/exemplo-revisao.md), [decisão](skills/branding/assets/exemplo-decisao.md) e [ideias novas](skills/branding/assets/exemplo-explorar.md).
 
 ## Como instalar
 
@@ -47,6 +49,7 @@ Peça com as suas palavras:
 - "Faça o diagnóstico da minha marca."
 - "Revise este post usando o guia da marca."
 - "Compramos uma empresa. Mantenho o nome dela?"
+- "Me dê ideias novas para falar da nossa marca."
 
 No Claude Code, também dá para chamar com `/branding`.
 
