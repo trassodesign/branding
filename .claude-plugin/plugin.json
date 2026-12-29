@@ -1,0 +1,22 @@
+{
+  "name": "trasso-branding",
+  "displayName": "Branding por trasso",
+  "version": "1.0.0",
+  "description": "Entrevista você sobre a sua empresa e mostra o que a marca já tem, o que falta e o que resolver primeiro. Também revisa textos, ajuda a decidir nomes e traz ideias novas para falar da marca. Em português.",
+  "author": {
+    "name": "trasso",
+    "url": "https://trasso.design"
+  },
+  "homepage": "https://trasso.design/skill-branding",
+  "repository": "https://github.com/trassodesign/branding",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "branding",
+    "marca",
+    "diagnostico-de-marca",
+    "tom-de-voz",
+    "naming",
+    "posicionamento",
+    "portugues"
+  ]
+}
