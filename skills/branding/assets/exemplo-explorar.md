@@ -8,20 +8,20 @@
 
 **O ponto de partida:** a mesma ideia, agora em cenas. É o que os clientes mais elogiam, e já acontece em todas as unidades. [fato]
 
-### 1. A pergunta boba
+### 1. Pode perguntar de novo
 
-Quem cuida de um bicho quase sempre pede desculpa antes de perguntar. Aqui, a pergunta "boba" é por onde a consulta começa.
+Muita gente diz "entendi" sem ter entendido, por vergonha de perguntar outra vez. Aqui, a segunda pergunta é bem-vinda.
 
 - **De onde vem:** do medo da persona, de que a pergunta dela pareça boba. [opinião]
-- **Uso, série de posts:** "Pergunta boba nº 1: 'ele late dormindo, está sofrendo?' Não é boba. E a resposta costuma ser mais tranquila do que parece. Traga a sua na próxima consulta."
-- **Até onde vai:** não serve para sintoma grave. Ali a pessoa precisa de orientação, não de leveza.
+- **Uso, série de posts:** "Sabe aquele 'entendi' de quem não entendeu? Aqui não precisa. Pode perguntar de novo, que a gente explica de outro jeito."
+- **Até onde vai:** só vale se a equipe tiver tempo para explicar outra vez. Em emergência, primeiro se atende, depois se explica.
 
 ### 2. Conversa de muro
 
 No quintal, notícia se dá por cima do muro: com calma, olhando nos olhos, em palavras que todo mundo entende.
 
 - **De onde vem:** da origem do nome, os quintais das casas onde os fundadores cresceram. [fato]
-- **Uso, quadro na recepção:** "Aqui a gente conversa como no quintal de casa. Não entendeu? A gente explica de novo."
+- **Uso, quadro na recepção:** "Aqui a gente conversa como no quintal de casa: com calma e sem palavra difícil."
 - **Até onde vai:** em cirurgia e despedida, a imagem fica leve demais.
 
 ### 3. O orçamento que se lê em voz alta
