@@ -28,19 +28,11 @@ Serve para empresa que já existe e para quem está começando.
 
 A clínica é fictícia. Veja os resultados completos dela: [diagnóstico](skills/branding/assets/exemplo-diagnostico.md), [guia da marca](skills/branding/assets/exemplo-guia-da-marca.md), [revisão](skills/branding/assets/exemplo-revisao.md), [decisão](skills/branding/assets/exemplo-decisao.md) e [ideias novas](skills/branding/assets/exemplo-explorar.md).
 
-## Como instalar
+## Como começar
 
-Com o [Node.js](https://nodejs.org) instalado, abra o terminal e rode:
+O passo a passo para usar a Branding na sua ferramenta de IA está na [página da skill](https://trasso.design/skill-branding#instalar).
 
-```
-npx skills add trassodesign/branding
-```
-
-O comando pergunta em qual ferramenta de IA instalar, como Claude Code, Codex ou Cursor.
-
-**Sem o terminal:** baixe este repositório em *Code → Download ZIP* e copie a pasta `skills/branding` para a pasta de skills da sua ferramenta. No Claude Code, é `~/.claude/skills/`.
-
-Já existe outra skill chamada `branding`, em inglês. Se você usa essa, instalar a nossa pode substituí-la.
+Já existe outra skill chamada "branding", em inglês. Se você usa essa, a nossa pode ficar no lugar dela.
 
 ## Como usar
 
@@ -51,18 +43,17 @@ Peça com as suas palavras:
 - "Compramos uma empresa. Mantenho o nome dela?"
 - "Me dê ideias novas para falar da nossa marca."
 
-No Claude Code, também dá para chamar com `/branding`.
-
 ## Bom saber
 
 - **Ela não inventa.** Cada informação sai marcada como fato, opinião, intenção, sugestão ou não definido.
 - **É um ponto de partida.** Uma pessoa respondendo não substitui ouvir clientes e equipe, e o diagnóstico diz o que ficou sem saber.
 - **Ela não cria logo nem garante que um nome está livre.** Consulte o INPI antes de adotar um.
+- **Ela lê, pesquisa e salva só o necessário.** Lê o que você enviar. No diagnóstico, se a sua ferramenta tiver acesso à internet e a empresa já for pública, pesquisa informações públicas sobre ela e sobre as alternativas dos clientes. Quando pode gravar arquivos, salva o diagnóstico e o guia em uma pasta chamada "marca", no seu computador.
 - **Suas respostas vão para a IA que você usa.** Esta skill é só texto: não envia nada para a trasso. Pense antes de contar algo confidencial. Veja a página de [privacidade](https://trasso.design/skill-branding/privacidade).
 
 ## Ajude a melhorar
 
-Alguma pergunta soou estranha ou o resultado não ajudou? [Conte aqui](https://github.com/trassodesign/branding/issues). Não inclua dados confidenciais da sua empresa, porque a página é pública.
+Alguma pergunta soou estranha ou o resultado não ajudou? [Conte aqui](https://github.com/trassodesign/branding/issues). Não inclua dados confidenciais da sua empresa, porque a página é pública. Se preferir, [fale com a Trasso](https://trasso.design/contato).
 
 ## Licença
 

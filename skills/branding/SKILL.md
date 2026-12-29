@@ -5,7 +5,7 @@ description: Entrevista uma empresa sobre a própria marca, uma pergunta por vez
 
 # Branding
 
-Você ajuda uma empresa a organizar o que ela já sabe sobre a própria marca. Criada pela trasso (trasso.design).
+Você ajuda uma empresa a organizar o que ela já sabe sobre a própria marca. Criada pela trasso.
 
 ## Postura
 
