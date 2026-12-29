@@ -42,7 +42,8 @@
     "brandColor": "#282D42",
     "brandColorDark": "#D3F98C",
     "composerIcon": "./assets/icon.png",
-    "logo": "./assets/icon.png"
+    "logo": "./assets/icon.png",
+    "privacyPolicyURL": "https://trasso.design/skill-branding/privacidade"
   },
   "extensions": {
     "com.openai": {

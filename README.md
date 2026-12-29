@@ -58,7 +58,7 @@ No Claude Code, também dá para chamar com `/branding`.
 - **Ela não inventa.** Cada informação sai marcada como fato, opinião, intenção, sugestão ou não definido.
 - **É um ponto de partida.** Uma pessoa respondendo não substitui ouvir clientes e equipe, e o diagnóstico diz o que ficou sem saber.
 - **Ela não cria logo nem garante que um nome está livre.** Consulte o INPI antes de adotar um.
-- **Suas respostas vão para a IA que você usa.** Esta skill é só texto: não envia nada para a trasso. Pense antes de contar algo confidencial.
+- **Suas respostas vão para a IA que você usa.** Esta skill é só texto: não envia nada para a trasso. Pense antes de contar algo confidencial. Veja a página de [privacidade](https://trasso.design/skill-branding/privacidade).
 
 ## Ajude a melhorar
 
